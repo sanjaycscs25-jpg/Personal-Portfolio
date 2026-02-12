@@ -1,0 +1,35 @@
+body{
+    background-image: url('download (4).jpg')
+}
+.profile img{
+    height: 200x;
+    width: 200px; 
+    border-radius: 50%;
+    border: 4px solid rgb(234, 146, 223);
+}
+.left h2{
+    margin: 20px 0 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px goldenrod;
+}
+h1{
+    color: rgb(252, 163, 47);
+}
+h2{
+     
+    color: rgb(240, 156, 95);
+}
+ h3{
+    color: rgb(115, 114, 113);
+}
+ h4{
+    color: rgb(130, 2, 251);
+}
+ h5{
+    color: rgb(254, 216, 2);
+    font-size: larger;
+}
+h6{
+    color: rgb(1, 56, 1);
+    font-size: larger;
+}
